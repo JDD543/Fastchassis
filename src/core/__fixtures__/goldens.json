@@ -1,0 +1,1134 @@
+{
+  "ctx": {
+    "wheelbase": 2530,
+    "ftrack": 1570,
+    "rtrack": 1570,
+    "cogH": 300,
+    "frontPct": 44,
+    "brakeBiasF": 65
+  },
+  "configs": {
+    "strut.front": {
+      "static": {
+        "kpi": 11.802434207783548,
+        "caster": 1.282527082710176,
+        "scrub": 8.656716417910445,
+        "trail": 8.35820895522388,
+        "camber": 0,
+        "toe": 0
+      },
+      "metricsAll": {
+        "camber": 0,
+        "toe": 0,
+        "caster": 1.282527082710176,
+        "kpi": 11.802434207783548,
+        "scrub": 8.656716417910445,
+        "rcH": 82.84547145899913,
+        "camberGain": -0.21052059835613768,
+        "bumpSteer": 0.1446828518021462,
+        "ack": -55.888655750953454,
+        "antiDive": 15.596138380492395,
+        "antiSquat": -32.49318983427161
+      },
+      "sideIC": [
+        30760.008273096893,
+        -875.1669424365643
+      ],
+      "sweep": {
+        "bsGrad": 0.014444444444444446,
+        "rowCount": 33,
+        "rows": [
+          {
+            "travel": -63,
+            "camber": 1.59,
+            "toe": -0.739,
+            "rcH": 198.8,
+            "halftrack": -3.62
+          },
+          {
+            "travel": -59.1,
+            "camber": 1.477,
+            "toe": -0.702,
+            "rcH": 192,
+            "halftrack": -3.14
+          },
+          {
+            "travel": -55.2,
+            "camber": 1.365,
+            "toe": -0.664,
+            "rcH": 185.1,
+            "halftrack": -2.7
+          },
+          {
+            "travel": -51.3,
+            "camber": 1.256,
+            "toe": -0.625,
+            "rcH": 178.2,
+            "halftrack": -2.29
+          },
+          {
+            "travel": -47.4,
+            "camber": 1.148,
+            "toe": -0.585,
+            "rcH": 171.2,
+            "halftrack": -1.91
+          },
+          {
+            "travel": -43.4,
+            "camber": 1.042,
+            "toe": -0.543,
+            "rcH": 164.2,
+            "halftrack": -1.57
+          },
+          {
+            "travel": -39.5,
+            "camber": 0.937,
+            "toe": -0.5,
+            "rcH": 157.1,
+            "halftrack": -1.26
+          },
+          {
+            "travel": -35.6,
+            "camber": 0.835,
+            "toe": -0.456,
+            "rcH": 149.9,
+            "halftrack": -0.98
+          },
+          {
+            "travel": -31.6,
+            "camber": 0.734,
+            "toe": -0.411,
+            "rcH": 142.7,
+            "halftrack": -0.74
+          },
+          {
+            "travel": -27.7,
+            "camber": 0.635,
+            "toe": -0.364,
+            "rcH": 135.5,
+            "halftrack": -0.53
+          },
+          {
+            "travel": -23.7,
+            "camber": 0.538,
+            "toe": -0.317,
+            "rcH": 128.2,
+            "halftrack": -0.36
+          },
+          {
+            "travel": -19.8,
+            "camber": 0.443,
+            "toe": -0.267,
+            "rcH": 120.8,
+            "halftrack": -0.21
+          },
+          {
+            "travel": -15.8,
+            "camber": 0.351,
+            "toe": -0.217,
+            "rcH": 113.4,
+            "halftrack": -0.11
+          },
+          {
+            "travel": -11.9,
+            "camber": 0.26,
+            "toe": -0.165,
+            "rcH": 105.8,
+            "halftrack": -0.03
+          },
+          {
+            "travel": -7.9,
+            "camber": 0.171,
+            "toe": -0.111,
+            "rcH": 98.2,
+            "halftrack": 0.01
+          },
+          {
+            "travel": -4,
+            "camber": 0.084,
+            "toe": -0.056,
+            "rcH": 90.6,
+            "halftrack": 0.02
+          },
+          {
+            "travel": 0,
+            "camber": 0,
+            "toe": 0,
+            "rcH": 82.8,
+            "halftrack": 0
+          },
+          {
+            "travel": 4,
+            "camber": -0.082,
+            "toe": 0.058,
+            "rcH": 75,
+            "halftrack": -0.06
+          },
+          {
+            "travel": 7.9,
+            "camber": -0.162,
+            "toe": 0.117,
+            "rcH": 67.1,
+            "halftrack": -0.14
+          },
+          {
+            "travel": 11.9,
+            "camber": -0.24,
+            "toe": 0.178,
+            "rcH": 59.1,
+            "halftrack": -0.27
+          },
+          {
+            "travel": 15.8,
+            "camber": -0.315,
+            "toe": 0.241,
+            "rcH": 51,
+            "halftrack": -0.42
+          },
+          {
+            "travel": 19.8,
+            "camber": -0.388,
+            "toe": 0.305,
+            "rcH": 42.9,
+            "halftrack": -0.61
+          },
+          {
+            "travel": 23.7,
+            "camber": -0.459,
+            "toe": 0.371,
+            "rcH": 34.6,
+            "halftrack": -0.82
+          },
+          {
+            "travel": 27.7,
+            "camber": -0.527,
+            "toe": 0.439,
+            "rcH": 26.2,
+            "halftrack": -1.07
+          },
+          {
+            "travel": 31.6,
+            "camber": -0.593,
+            "toe": 0.508,
+            "rcH": 17.8,
+            "halftrack": -1.36
+          },
+          {
+            "travel": 35.6,
+            "camber": -0.656,
+            "toe": 0.58,
+            "rcH": 9.2,
+            "halftrack": -1.67
+          },
+          {
+            "travel": 39.5,
+            "camber": -0.716,
+            "toe": 0.653,
+            "rcH": 0.5,
+            "halftrack": -2.02
+          },
+          {
+            "travel": 43.4,
+            "camber": -0.774,
+            "toe": 0.728,
+            "rcH": -8.3,
+            "halftrack": -2.39
+          },
+          {
+            "travel": 47.4,
+            "camber": -0.829,
+            "toe": 0.805,
+            "rcH": -17.2,
+            "halftrack": -2.8
+          },
+          {
+            "travel": 51.3,
+            "camber": -0.882,
+            "toe": 0.884,
+            "rcH": -26.3,
+            "halftrack": -3.24
+          },
+          {
+            "travel": 55.2,
+            "camber": -0.931,
+            "toe": 0.965,
+            "rcH": -35.4,
+            "halftrack": -3.71
+          },
+          {
+            "travel": 59.1,
+            "camber": -0.978,
+            "toe": 1.048,
+            "rcH": -44.7,
+            "halftrack": -4.21
+          },
+          {
+            "travel": 63,
+            "camber": -1.022,
+            "toe": 1.133,
+            "rcH": -54.2,
+            "halftrack": -4.75
+          }
+        ]
+      },
+      "ackStatic": {
+        "pct": -55.888655750953454,
+        "Y0": 1151.5983606557375,
+        "Xconv": 7068.930817610065
+      }
+    },
+    "strut.rear": {
+      "static": {
+        "kpi": 11.802434207783548,
+        "caster": 1.282527082710176,
+        "scrub": 8.656716417910445,
+        "trail": 8.35820895522388,
+        "camber": 0,
+        "toe": 0
+      },
+      "metricsAll": {
+        "camber": 0,
+        "toe": 0,
+        "caster": 1.282527082710176,
+        "kpi": 11.802434207783548,
+        "scrub": 8.656716417910445,
+        "rcH": 82.84547145899913,
+        "camberGain": -0.20440066519594174,
+        "bumpSteer": -0.13661426500562604,
+        "ack": 52.75370214016495,
+        "antiDive": 34.13388507638492,
+        "antiSquat": -2.1376889696580625
+      },
+      "sideIC": [
+        -5189.642590941108,
+        323.15475303137055
+      ],
+      "sweep": {
+        "bsGrad": -0.013670886075949368,
+        "rowCount": 33,
+        "rows": [
+          {
+            "travel": -63,
+            "camber": 1.563,
+            "toe": 0.771,
+            "rcH": 198.8,
+            "halftrack": -3.58
+          },
+          {
+            "travel": -59.1,
+            "camber": 1.451,
+            "toe": 0.728,
+            "rcH": 192,
+            "halftrack": -3.11
+          },
+          {
+            "travel": -55.2,
+            "camber": 1.341,
+            "toe": 0.684,
+            "rcH": 185.1,
+            "halftrack": -2.66
+          },
+          {
+            "travel": -51.2,
+            "camber": 1.232,
+            "toe": 0.639,
+            "rcH": 178.2,
+            "halftrack": -2.26
+          },
+          {
+            "travel": -47.3,
+            "camber": 1.126,
+            "toe": 0.594,
+            "rcH": 171.2,
+            "halftrack": -1.88
+          },
+          {
+            "travel": -43.4,
+            "camber": 1.021,
+            "toe": 0.548,
+            "rcH": 164.2,
+            "halftrack": -1.54
+          },
+          {
+            "travel": -39.5,
+            "camber": 0.918,
+            "toe": 0.502,
+            "rcH": 157.1,
+            "halftrack": -1.23
+          },
+          {
+            "travel": -35.5,
+            "camber": 0.817,
+            "toe": 0.455,
+            "rcH": 149.9,
+            "halftrack": -0.96
+          },
+          {
+            "travel": -31.6,
+            "camber": 0.718,
+            "toe": 0.407,
+            "rcH": 142.7,
+            "halftrack": -0.72
+          },
+          {
+            "travel": -27.6,
+            "camber": 0.621,
+            "toe": 0.359,
+            "rcH": 135.5,
+            "halftrack": -0.51
+          },
+          {
+            "travel": -23.7,
+            "camber": 0.525,
+            "toe": 0.31,
+            "rcH": 128.2,
+            "halftrack": -0.34
+          },
+          {
+            "travel": -19.8,
+            "camber": 0.432,
+            "toe": 0.26,
+            "rcH": 120.8,
+            "halftrack": -0.2
+          },
+          {
+            "travel": -15.8,
+            "camber": 0.342,
+            "toe": 0.21,
+            "rcH": 113.4,
+            "halftrack": -0.09
+          },
+          {
+            "travel": -11.9,
+            "camber": 0.253,
+            "toe": 0.158,
+            "rcH": 105.8,
+            "halftrack": -0.02
+          },
+          {
+            "travel": -7.9,
+            "camber": 0.166,
+            "toe": 0.106,
+            "rcH": 98.2,
+            "halftrack": 0.02
+          },
+          {
+            "travel": -4,
+            "camber": 0.082,
+            "toe": 0.054,
+            "rcH": 90.6,
+            "halftrack": 0.03
+          },
+          {
+            "travel": 0,
+            "camber": 0,
+            "toe": 0,
+            "rcH": 82.8,
+            "halftrack": 0
+          },
+          {
+            "travel": 4,
+            "camber": -0.08,
+            "toe": -0.054,
+            "rcH": 75,
+            "halftrack": -0.06
+          },
+          {
+            "travel": 7.9,
+            "camber": -0.157,
+            "toe": -0.109,
+            "rcH": 67.1,
+            "halftrack": -0.15
+          },
+          {
+            "travel": 11.9,
+            "camber": -0.232,
+            "toe": -0.165,
+            "rcH": 59.1,
+            "halftrack": -0.27
+          },
+          {
+            "travel": 15.8,
+            "camber": -0.304,
+            "toe": -0.222,
+            "rcH": 51,
+            "halftrack": -0.43
+          },
+          {
+            "travel": 19.7,
+            "camber": -0.374,
+            "toe": -0.28,
+            "rcH": 42.9,
+            "halftrack": -0.62
+          },
+          {
+            "travel": 23.7,
+            "camber": -0.442,
+            "toe": -0.339,
+            "rcH": 34.6,
+            "halftrack": -0.84
+          },
+          {
+            "travel": 27.6,
+            "camber": -0.507,
+            "toe": -0.398,
+            "rcH": 26.2,
+            "halftrack": -1.09
+          },
+          {
+            "travel": 31.6,
+            "camber": -0.569,
+            "toe": -0.458,
+            "rcH": 17.8,
+            "halftrack": -1.38
+          },
+          {
+            "travel": 35.5,
+            "camber": -0.628,
+            "toe": -0.52,
+            "rcH": 9.2,
+            "halftrack": -1.7
+          },
+          {
+            "travel": 39.4,
+            "camber": -0.685,
+            "toe": -0.582,
+            "rcH": 0.5,
+            "halftrack": -2.05
+          },
+          {
+            "travel": 43.4,
+            "camber": -0.739,
+            "toe": -0.646,
+            "rcH": -8.3,
+            "halftrack": -2.43
+          },
+          {
+            "travel": 47.3,
+            "camber": -0.79,
+            "toe": -0.71,
+            "rcH": -17.2,
+            "halftrack": -2.84
+          },
+          {
+            "travel": 51.2,
+            "camber": -0.838,
+            "toe": -0.775,
+            "rcH": -26.3,
+            "halftrack": -3.28
+          },
+          {
+            "travel": 55.1,
+            "camber": -0.883,
+            "toe": -0.842,
+            "rcH": -35.4,
+            "halftrack": -3.75
+          },
+          {
+            "travel": 59,
+            "camber": -0.924,
+            "toe": -0.91,
+            "rcH": -44.7,
+            "halftrack": -4.26
+          },
+          {
+            "travel": 62.9,
+            "camber": -0.963,
+            "toe": -0.978,
+            "rcH": -54.2,
+            "halftrack": -4.79
+          }
+        ]
+      },
+      "ackStatic": {
+        "pct": 52.75370214016495,
+        "Y0": 349.0232108317217,
+        "Xconv": -2269.748427672959
+      }
+    },
+    "dw.front": {
+      "static": {
+        "kpi": 10.007979801441339,
+        "caster": 0,
+        "scrub": 23.529411764705884,
+        "trail": 0,
+        "camber": 0,
+        "toe": 0
+      },
+      "metricsAll": {
+        "camber": 0,
+        "toe": 0,
+        "caster": 0,
+        "kpi": 10.007979801441339,
+        "scrub": 23.529411764705884,
+        "rcH": 15.180733779143324,
+        "camberGain": -0.12637743785160768,
+        "bumpSteer": -0.07794480041312409,
+        "ack": -57.10600564288604,
+        "antiDive": 31.891866951046033,
+        "antiSquat": -5.760924889451526
+      },
+      "sideIC": [
+        -6037.235305116578,
+        351.24117683721926
+      ],
+      "sweep": {
+        "bsGrad": -0.007802197802197803,
+        "rowCount": 36,
+        "rows": [
+          {
+            "travel": -64.7,
+            "camber": 0.23,
+            "toe": 0.464,
+            "rcH": 124,
+            "halftrack": -4.29
+          },
+          {
+            "travel": -61.2,
+            "camber": 0.251,
+            "toe": 0.44,
+            "rcH": 117.1,
+            "halftrack": -3.65
+          },
+          {
+            "travel": -57.6,
+            "camber": 0.267,
+            "toe": 0.415,
+            "rcH": 110.3,
+            "halftrack": -3.07
+          },
+          {
+            "travel": -54.1,
+            "camber": 0.279,
+            "toe": 0.39,
+            "rcH": 103.6,
+            "halftrack": -2.53
+          },
+          {
+            "travel": -50.5,
+            "camber": 0.287,
+            "toe": 0.365,
+            "rcH": 97,
+            "halftrack": -2.03
+          },
+          {
+            "travel": -46.9,
+            "camber": 0.291,
+            "toe": 0.341,
+            "rcH": 90.5,
+            "halftrack": -1.59
+          },
+          {
+            "travel": -43.4,
+            "camber": 0.291,
+            "toe": 0.316,
+            "rcH": 84.1,
+            "halftrack": -1.18
+          },
+          {
+            "travel": -39.8,
+            "camber": 0.287,
+            "toe": 0.291,
+            "rcH": 77.8,
+            "halftrack": -0.83
+          },
+          {
+            "travel": -36.2,
+            "camber": 0.279,
+            "toe": 0.266,
+            "rcH": 71.6,
+            "halftrack": -0.52
+          },
+          {
+            "travel": -32.6,
+            "camber": 0.268,
+            "toe": 0.24,
+            "rcH": 65.5,
+            "halftrack": -0.26
+          },
+          {
+            "travel": -29,
+            "camber": 0.253,
+            "toe": 0.215,
+            "rcH": 59.5,
+            "halftrack": -0.05
+          },
+          {
+            "travel": -25.4,
+            "camber": 0.234,
+            "toe": 0.189,
+            "rcH": 53.6,
+            "halftrack": 0.12
+          },
+          {
+            "travel": -21.8,
+            "camber": 0.211,
+            "toe": 0.163,
+            "rcH": 47.8,
+            "halftrack": 0.24
+          },
+          {
+            "travel": -18.2,
+            "camber": 0.185,
+            "toe": 0.137,
+            "rcH": 42.1,
+            "halftrack": 0.32
+          },
+          {
+            "travel": -14.5,
+            "camber": 0.155,
+            "toe": 0.11,
+            "rcH": 36.5,
+            "halftrack": 0.34
+          },
+          {
+            "travel": -10.9,
+            "camber": 0.122,
+            "toe": 0.083,
+            "rcH": 31,
+            "halftrack": 0.33
+          },
+          {
+            "travel": -7.3,
+            "camber": 0.085,
+            "toe": 0.056,
+            "rcH": 25.6,
+            "halftrack": 0.26
+          },
+          {
+            "travel": -3.6,
+            "camber": 0.044,
+            "toe": 0.028,
+            "rcH": 20.3,
+            "halftrack": 0.16
+          },
+          {
+            "travel": 0,
+            "camber": 0,
+            "toe": 0,
+            "rcH": 15.2,
+            "halftrack": 0
+          },
+          {
+            "travel": 3.6,
+            "camber": -0.048,
+            "toe": -0.028,
+            "rcH": 10.1,
+            "halftrack": -0.2
+          },
+          {
+            "travel": 7.3,
+            "camber": -0.099,
+            "toe": -0.057,
+            "rcH": 5.2,
+            "halftrack": -0.45
+          },
+          {
+            "travel": 10.9,
+            "camber": -0.154,
+            "toe": -0.087,
+            "rcH": 0.4,
+            "halftrack": -0.74
+          },
+          {
+            "travel": 14.6,
+            "camber": -0.213,
+            "toe": -0.117,
+            "rcH": -4.4,
+            "halftrack": -1.08
+          },
+          {
+            "travel": 18.2,
+            "camber": -0.275,
+            "toe": -0.147,
+            "rcH": -9,
+            "halftrack": -1.47
+          },
+          {
+            "travel": 21.9,
+            "camber": -0.34,
+            "toe": -0.178,
+            "rcH": -13.4,
+            "halftrack": -1.9
+          },
+          {
+            "travel": 25.5,
+            "camber": -0.41,
+            "toe": -0.21,
+            "rcH": -17.8,
+            "halftrack": -2.38
+          },
+          {
+            "travel": 29.2,
+            "camber": -0.483,
+            "toe": -0.242,
+            "rcH": -22,
+            "halftrack": -2.9
+          },
+          {
+            "travel": 32.8,
+            "camber": -0.56,
+            "toe": -0.275,
+            "rcH": -26.1,
+            "halftrack": -3.48
+          },
+          {
+            "travel": 36.4,
+            "camber": -0.64,
+            "toe": -0.309,
+            "rcH": -30,
+            "halftrack": -4.09
+          },
+          {
+            "travel": 40.1,
+            "camber": -0.725,
+            "toe": -0.343,
+            "rcH": -33.9,
+            "halftrack": -4.76
+          },
+          {
+            "travel": 43.7,
+            "camber": -0.813,
+            "toe": -0.378,
+            "rcH": -37.5,
+            "halftrack": -5.47
+          },
+          {
+            "travel": 47.4,
+            "camber": -0.905,
+            "toe": -0.414,
+            "rcH": -41.1,
+            "halftrack": -6.23
+          },
+          {
+            "travel": 51,
+            "camber": -1.001,
+            "toe": -0.45,
+            "rcH": -44.4,
+            "halftrack": -7.03
+          },
+          {
+            "travel": 54.6,
+            "camber": -1.1,
+            "toe": -0.488,
+            "rcH": -47.7,
+            "halftrack": -7.88
+          },
+          {
+            "travel": 58.3,
+            "camber": -1.204,
+            "toe": -0.526,
+            "rcH": -50.7,
+            "halftrack": -8.78
+          },
+          {
+            "travel": 61.9,
+            "camber": -1.312,
+            "toe": -0.565,
+            "rcH": -53.6,
+            "halftrack": -9.73
+          }
+        ]
+      },
+      "ackStatic": {
+        "pct": -57.10600564288604,
+        "Y0": 1146.4117647058831,
+        "Xconv": 6960.357142857136
+      }
+    },
+    "dw.rear": {
+      "static": {
+        "kpi": 10.007979801441339,
+        "caster": 0,
+        "scrub": 23.529411764705884,
+        "trail": 0,
+        "camber": 0,
+        "toe": 0
+      },
+      "metricsAll": {
+        "camber": 0,
+        "toe": 0,
+        "caster": 0,
+        "kpi": 10.007979801441339,
+        "scrub": 23.529411764705884,
+        "rcH": 15.180733779143324,
+        "camberGain": -0.1263882087320917,
+        "bumpSteer": 0.07785759067296656,
+        "ack": 57.10600564288602,
+        "antiDive": 20.976558301078267,
+        "antiSquat": -23.6732262637576
+      },
+      "sideIC": [
+        -30404.87483892228,
+        1163.495827964076
+      ],
+      "sweep": {
+        "bsGrad": 0.007774725274725276,
+        "rowCount": 36,
+        "rows": [
+          {
+            "travel": -64.7,
+            "camber": 0.225,
+            "toe": -0.33,
+            "rcH": 124,
+            "halftrack": -4.29
+          },
+          {
+            "travel": -61.2,
+            "camber": 0.246,
+            "toe": -0.321,
+            "rcH": 117.1,
+            "halftrack": -3.65
+          },
+          {
+            "travel": -57.6,
+            "camber": 0.263,
+            "toe": -0.31,
+            "rcH": 110.3,
+            "halftrack": -3.07
+          },
+          {
+            "travel": -54.1,
+            "camber": 0.275,
+            "toe": -0.299,
+            "rcH": 103.6,
+            "halftrack": -2.53
+          },
+          {
+            "travel": -50.5,
+            "camber": 0.283,
+            "toe": -0.286,
+            "rcH": 97,
+            "halftrack": -2.03
+          },
+          {
+            "travel": -46.9,
+            "camber": 0.288,
+            "toe": -0.273,
+            "rcH": 90.5,
+            "halftrack": -1.58
+          },
+          {
+            "travel": -43.4,
+            "camber": 0.288,
+            "toe": -0.258,
+            "rcH": 84.1,
+            "halftrack": -1.18
+          },
+          {
+            "travel": -39.8,
+            "camber": 0.285,
+            "toe": -0.243,
+            "rcH": 77.8,
+            "halftrack": -0.83
+          },
+          {
+            "travel": -36.2,
+            "camber": 0.277,
+            "toe": -0.226,
+            "rcH": 71.6,
+            "halftrack": -0.52
+          },
+          {
+            "travel": -32.6,
+            "camber": 0.266,
+            "toe": -0.208,
+            "rcH": 65.5,
+            "halftrack": -0.26
+          },
+          {
+            "travel": -29,
+            "camber": 0.251,
+            "toe": -0.19,
+            "rcH": 59.5,
+            "halftrack": -0.05
+          },
+          {
+            "travel": -25.4,
+            "camber": 0.233,
+            "toe": -0.17,
+            "rcH": 53.6,
+            "halftrack": 0.12
+          },
+          {
+            "travel": -21.8,
+            "camber": 0.21,
+            "toe": -0.149,
+            "rcH": 47.8,
+            "halftrack": 0.24
+          },
+          {
+            "travel": -18.2,
+            "camber": 0.185,
+            "toe": -0.127,
+            "rcH": 42.1,
+            "halftrack": 0.32
+          },
+          {
+            "travel": -14.5,
+            "camber": 0.155,
+            "toe": -0.104,
+            "rcH": 36.5,
+            "halftrack": 0.34
+          },
+          {
+            "travel": -10.9,
+            "camber": 0.122,
+            "toe": -0.08,
+            "rcH": 31,
+            "halftrack": 0.33
+          },
+          {
+            "travel": -7.3,
+            "camber": 0.085,
+            "toe": -0.054,
+            "rcH": 25.6,
+            "halftrack": 0.26
+          },
+          {
+            "travel": -3.6,
+            "camber": 0.044,
+            "toe": -0.028,
+            "rcH": 20.3,
+            "halftrack": 0.16
+          },
+          {
+            "travel": 0,
+            "camber": 0,
+            "toe": 0,
+            "rcH": 15.2,
+            "halftrack": 0
+          },
+          {
+            "travel": 3.6,
+            "camber": -0.048,
+            "toe": 0.029,
+            "rcH": 10.1,
+            "halftrack": -0.2
+          },
+          {
+            "travel": 7.3,
+            "camber": -0.099,
+            "toe": 0.059,
+            "rcH": 5.2,
+            "halftrack": -0.45
+          },
+          {
+            "travel": 10.9,
+            "camber": -0.154,
+            "toe": 0.09,
+            "rcH": 0.4,
+            "halftrack": -0.74
+          },
+          {
+            "travel": 14.6,
+            "camber": -0.213,
+            "toe": 0.123,
+            "rcH": -4.4,
+            "halftrack": -1.08
+          },
+          {
+            "travel": 18.2,
+            "camber": -0.275,
+            "toe": 0.156,
+            "rcH": -9,
+            "halftrack": -1.47
+          },
+          {
+            "travel": 21.9,
+            "camber": -0.341,
+            "toe": 0.191,
+            "rcH": -13.4,
+            "halftrack": -1.9
+          },
+          {
+            "travel": 25.5,
+            "camber": -0.411,
+            "toe": 0.228,
+            "rcH": -17.8,
+            "halftrack": -2.38
+          },
+          {
+            "travel": 29.2,
+            "camber": -0.484,
+            "toe": 0.265,
+            "rcH": -22,
+            "halftrack": -2.9
+          },
+          {
+            "travel": 32.8,
+            "camber": -0.562,
+            "toe": 0.304,
+            "rcH": -26.1,
+            "halftrack": -3.48
+          },
+          {
+            "travel": 36.4,
+            "camber": -0.643,
+            "toe": 0.344,
+            "rcH": -30,
+            "halftrack": -4.09
+          },
+          {
+            "travel": 40.1,
+            "camber": -0.727,
+            "toe": 0.386,
+            "rcH": -33.9,
+            "halftrack": -4.76
+          },
+          {
+            "travel": 43.7,
+            "camber": -0.816,
+            "toe": 0.428,
+            "rcH": -37.5,
+            "halftrack": -5.47
+          },
+          {
+            "travel": 47.4,
+            "camber": -0.909,
+            "toe": 0.473,
+            "rcH": -41.1,
+            "halftrack": -6.23
+          },
+          {
+            "travel": 51,
+            "camber": -1.005,
+            "toe": 0.518,
+            "rcH": -44.4,
+            "halftrack": -7.03
+          },
+          {
+            "travel": 54.6,
+            "camber": -1.106,
+            "toe": 0.565,
+            "rcH": -47.7,
+            "halftrack": -7.88
+          },
+          {
+            "travel": 58.3,
+            "camber": -1.21,
+            "toe": 0.614,
+            "rcH": -50.7,
+            "halftrack": -8.78
+          },
+          {
+            "travel": 61.9,
+            "camber": -1.319,
+            "toe": 0.664,
+            "rcH": -53.6,
+            "halftrack": -9.73
+          }
+        ]
+      },
+      "ackStatic": {
+        "pct": 57.10600564288602,
+        "Y0": 312.9999999999994,
+        "Xconv": -1900.3571428571358
+      }
+    }
+  },
+  "io": {
+    "swEquations": "' Suspension hardpoints (mm). Equations > Link to external file.\n' Suspension Geometry Maker v0.9\n\n' FRONT (strut)\n\"FL_WC_x\"= 0\n\"FL_WC_y\"= 0\n\"FL_WC_z\"= 310\n\"FL_spinTip_x\"= 0\n\"FL_spinTip_y\"= 1\n\"FL_spinTip_z\"= 310\n\"FL_LBJ_x\"= 5\n\"FL_LBJ_y\"= -40\n\"FL_LBJ_z\"= 150\n\"FL_Cf_x\"= 120\n\"FL_Cf_y\"= -430\n\"FL_Cf_z\"= 165\n\"FL_Cr_x\"= -180\n\"FL_Cr_y\"= -430\n\"FL_Cr_z\"= 175\n\"FL_T_x\"= -10\n\"FL_T_y\"= -180\n\"FL_T_z\"= 820\n\"FL_Ro_x\"= 150\n\"FL_Ro_y\"= -70\n\"FL_Ro_z\"= 180\n\"FL_Ri_x\"= 150\n\"FL_Ri_y\"= -430\n\"FL_Ri_z\"= 180\n\n' REAR (strut)\n\"RL_WC_x\"= 0\n\"RL_WC_y\"= 0\n\"RL_WC_z\"= 310\n\"RL_spinTip_x\"= 0\n\"RL_spinTip_y\"= 1\n\"RL_spinTip_z\"= 310\n\"RL_LBJ_x\"= 5\n\"RL_LBJ_y\"= -40\n\"RL_LBJ_z\"= 150\n\"RL_Cf_x\"= 120\n\"RL_Cf_y\"= -430\n\"RL_Cf_z\"= 165\n\"RL_Cr_x\"= -180\n\"RL_Cr_y\"= -430\n\"RL_Cr_z\"= 175\n\"RL_T_x\"= -10\n\"RL_T_y\"= -180\n\"RL_T_z\"= 820\n\"RL_Ro_x\"= -150\n\"RL_Ro_y\"= -70\n\"RL_Ro_z\"= 180\n\"RL_Ri_x\"= -150\n\"RL_Ri_y\"= -430\n\"RL_Ri_z\"= 180",
+    "xyzStrutFront": "0\t0\t310\n0\t1\t310\n5\t-40\t150\n120\t-430\t165\n-180\t-430\t175\n-10\t-180\t820\n150\t-70\t180\n150\t-430\t180"
+  }
+}
